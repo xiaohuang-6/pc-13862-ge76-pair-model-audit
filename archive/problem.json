@@ -1,0 +1,87 @@
+{
+  "id": "PC-013862",
+  "no": 13862,
+  "title": "Controlled light-neutrino-exchange matrix element for ⁷⁶Ge neutrinoless double-beta decay",
+  "summary": "Can different nuclear models agree on the germanium-76 neutrinoless double-beta decay matrix element precisely enough to sharpen neutrino mass inferences from experiments?",
+  "statement": "Assume neutrinoless double-beta decay of ⁷⁶Ge proceeds predominantly by exchange of the light Majorana neutrinos. Determine the magnitude of the nuclear matrix element between the ground states of ⁷⁶Ge and ⁷⁶Se, with the long-range neutrino-exchange and short-range contact contributions normalized consistently in the same convention. The inverse half-life in this mechanism depends on a calculable phase-space factor and on the squared product of that matrix element and the effective Majorana mass. Can different nuclear interactions and controlled many-body treatments agree within a quantified uncertainty small enough to narrow the resulting mass inference from germanium experiments?",
+  "field": "nuclear",
+  "sub": "neutrinos-and-fundamental-symmetries",
+  "also": [
+    "high_energy"
+  ],
+  "tags": [
+    "neutrinoless double-beta decay",
+    "chiral effective field theory",
+    "nuclear many-body theory",
+    "uncertainty quantification"
+  ],
+  "type": "computational_prediction",
+  "status": "partially_resolved",
+  "recently_solved": false,
+  "year": 2024,
+  "evidence": "E3",
+  "tier": "research_frontier",
+  "checked": "2026-12-13",
+  "sources": [
+    {
+      "venue": "Physical Review Letters",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2308.15634",
+      "role": "posed"
+    },
+    {
+      "venue": "Physical Review Letters",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2308.15634",
+      "role": "progress"
+    },
+    {
+      "title": "Uncertainty Quantification of the $^{76}$Ge Neutrinoless Double-Beta Decay Nuclear Matrix Element",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.21657",
+      "role": "progress"
+    },
+    {
+      "title": "Neutrinoless double beta decay: an Effective Field Theory perspective",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2612.04528",
+      "role": "restated as open"
+    },
+    {
+      "title": "First Results on the Search for Lepton Number Violating Neutrinoless Double- β Decay with the LEGEND-200 Experiment",
+      "venue": "Physical Review Letters",
+      "year": 2026,
+      "url": "https://doi.org/10.1103/25tk-nctn",
+      "role": "survey"
+    }
+  ],
+  "verification": "expert",
+  "still_open": "Can different nuclear interactions and controlled many-body treatments agree within a quantified uncertainty small enough to narrow the resulting mass inference from germanium experiments?",
+  "still_open_source": {
+    "url": "https://arxiv.org/abs/2612.04528",
+    "locator": "Current Status and Open Challenges, discussion of Figs. 9–10"
+  },
+  "settled": [
+    {
+      "text": "Bayesian model averaging restricts the intrinsic spread for a fixed shell-model valence space, interaction ensemble and transition-operator treatment.",
+      "url": "https://arxiv.org/abs/2605.21657",
+      "locator": "Abstract, interacting-shell-model uncertainty"
+    },
+    {
+      "text": "Evaluates operators through N²LO in QRPA and shell-model calculations including ⁷⁶Ge and shows differences across nuclear many-body treatments.",
+      "url": "https://arxiv.org/abs/2408.03373",
+      "locator": ""
+    },
+    {
+      "text": "Studies configuration mixing in NME calculations and its impact on the spread.",
+      "url": "https://arxiv.org/abs/2508.20323",
+      "locator": ""
+    },
+    {
+      "text": "Propagates ab initio and phenomenological NMEs to combined mass bounds, using Belley et al.’s ⁷⁶Ge distribution as input.",
+      "url": "https://arxiv.org/abs/2606.09288",
+      "locator": ""
+    }
+  ]
+}

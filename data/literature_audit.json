@@ -1,0 +1,153 @@
+{
+  "problem": "PC-013862",
+  "constants": {
+    "m_e_MeV": 0.51099895,
+    "g_A_std": 1.27,
+    "g_V": 1.0,
+    "G0nu_76Ge_yr_inv": 2.37e-15,
+    "a_s_inv_MeV": -8.3,
+    "a_t_inv_MeV": 36.0,
+    "hbarc_MeV_fm": 197.3269804,
+    "m_N_MeV": 938.918754
+  },
+  "belley_2024": {
+    "arxiv": "2308.15634",
+    "journal": "Phys. Rev. Lett. 132, 182502 (2024)",
+    "M_0nu": 2.60,
+    "M_plus": 1.28,
+    "M_minus": 1.36,
+    "error_budget": {
+      "eps_LEC": 0.75,
+      "eps_chiEFT": 0.30,
+      "eps_MBT": 0.88,
+      "eps_OP": 0.47,
+      "eps_EM_upper": 0.06
+    },
+    "em18_20": {
+      "VS_IMSRG_LR": 2.14,
+      "VS_IMSRG_LR_err": 0.09,
+      "VS_IMSRG_tot": 2.94,
+      "VS_IMSRG_tot_err": 0.08,
+      "IM_GCM_LR": 1.67,
+      "IM_GCM_tot": 2.25,
+      "IM_GCM_tot_err": 0.11,
+      "SR_range": [0.399, 0.526],
+      "N2LO_mu500": 0.079
+    },
+    "GERDA_T12_yr": 1.8e26,
+    "GERDA_reported_mbb_meV": {"central": 187, "plus": 205, "minus": 62},
+    "LEGEND1000_T12_yr": 1.3e28,
+    "LEGEND1000_reported_mbb_meV": {"central": 22, "plus": 24, "minus": 7},
+    "verbatim_typo_line240_G0nu_exponent": 14,
+    "correct_G0nu_exponent": -14
+  },
+  "castillo_2024": {
+    "arxiv": "2408.03373",
+    "venue": "INT-PUB-24-037 (PLB preprint)",
+    "ge76_table1": {
+      "pnQRPA": {"L": [5.23, 0.58], "S": [2.65, 1.16], "tot_usoft": [0.39, 0.31], "loop_soft": [0.28, 0.41]},
+      "NSM": {"L": [3.57, 0.25], "S": [0.97, 0.48], "tot_usoft": [-0.29, 0.09], "loop_soft": [0.05, 0.16]}
+    },
+    "ge76_table2": {
+      "pnQRPA": {"L": 4.68, "S": 1.93, "usoft": 0.50, "VV": -0.40, "AA": 0.16, "CT": 0.68},
+      "NSM": {"L": 3.32, "S": 0.85, "usoft": -0.29, "VV": -0.11, "AA": 0.05, "CT": 0.18}
+    },
+    "verbatim_typo_line257": "0g_{7/2}, 1d_{5/2}, 1d_{5/2}, 2s_{1/2} and 0h_{11/2} (1d_{5/2} duplicated instead of 1d_{3/2})"
+  },
+  "nomura_2025": {
+    "arxiv": "2508.20323",
+    "journal": "Phys. Lett. B 871, 139995 (2025)",
+    "g_A": 1.269,
+    "g_V": 1.0,
+    "table1_gs_gs": [
+      {"decay": "76Ge->76Se", "edf": "RHB", "M_GT": 1.48, "M_F": -0.06, "M_T": -0.04, "M_0nu": 1.48, "M_noCM": 2.81},
+      {"decay": "76Ge->76Se", "edf": "HFB", "M_GT": 3.12, "M_F": -0.13, "M_T": -0.09, "M_0nu": 3.10, "M_noCM": 4.05},
+      {"decay": "96Zr->96Mo", "edf": "RHB", "M_GT": 3.25, "M_F": -0.42, "M_T": 0.14, "M_0nu": 3.65, "M_noCM": 3.66},
+      {"decay": "96Zr->96Mo", "edf": "HFB", "M_GT": 4.04, "M_F": -0.64, "M_T": 0.15, "M_0nu": 4.58, "M_noCM": 4.12},
+      {"decay": "100Mo->100Ru", "edf": "RHB", "M_GT": 2.51, "M_F": -0.26, "M_T": 0.12, "M_0nu": 2.80, "M_noCM": 3.04},
+      {"decay": "100Mo->100Ru", "edf": "HFB", "M_GT": 3.52, "M_F": -0.45, "M_T": 0.16, "M_0nu": 3.95, "M_noCM": 3.92},
+      {"decay": "116Cd->116Sn", "edf": "RHB", "M_GT": 2.87, "M_F": -0.48, "M_T": 0.11, "M_0nu": 3.28, "M_noCM": 3.86},
+      {"decay": "116Cd->116Sn", "edf": "HFB", "M_GT": 3.38, "M_F": -0.53, "M_T": 0.13, "M_0nu": 3.85, "M_noCM": 3.96},
+      {"decay": "150Nd->150Sm", "edf": "RHB", "M_GT": 2.75, "M_F": -0.54, "M_T": 0.09, "M_0nu": 3.18, "M_noCM": 4.93},
+      {"decay": "150Nd->150Sm", "edf": "HFB", "M_GT": 2.62, "M_F": -0.60, "M_T": 0.07, "M_0nu": 3.06, "M_noCM": 4.76}
+    ],
+    "table2_gs_ex": [
+      {"decay": "76Ge->76Se", "edf": "RHB", "M_GT": 2.77, "M_F": -0.11, "M_T": -0.07, "M_0nu": 2.76, "M_noCM": 1.28},
+      {"decay": "76Ge->76Se", "edf": "HFB", "M_GT": 2.62, "M_F": -0.11, "M_T": -0.08, "M_0nu": 2.60, "M_noCM": 0.29},
+      {"decay": "96Zr->96Mo", "edf": "RHB", "M_GT": 0.25, "M_F": -0.04, "M_T": 0.01, "M_0nu": 0.28, "M_noCM": 0.28},
+      {"decay": "96Zr->96Mo", "edf": "HFB", "M_GT": 0.28, "M_F": -0.04, "M_T": 0.01, "M_0nu": 0.32, "M_noCM": 0.39},
+      {"decay": "100Mo->100Ru", "edf": "RHB", "M_GT": 0.18, "M_F": -0.02, "M_T": 0.01, "M_0nu": 0.20, "M_noCM": 0.10},
+      {"decay": "100Mo->100Ru", "edf": "HFB", "M_GT": 0.93, "M_F": -0.11, "M_T": 0.04, "M_0nu": 1.04, "M_noCM": 1.10},
+      {"decay": "116Cd->116Sn", "edf": "RHB", "M_GT": 0.38, "M_F": -0.07, "M_T": 0.01, "M_0nu": 0.43, "M_noCM": 0.69},
+      {"decay": "116Cd->116Sn", "edf": "HFB", "M_GT": 0.49, "M_F": -0.07, "M_T": 0.02, "M_0nu": 0.55, "M_noCM": 0.55},
+      {"decay": "150Nd->150Sm", "edf": "RHB", "M_GT": 0.11, "M_F": -0.02, "M_T": 0.01, "M_0nu": 0.13, "M_noCM": 0.83},
+      {"decay": "150Nd->150Sm", "edf": "HFB", "M_GT": 0.46, "M_F": -0.07, "M_T": 0.02, "M_0nu": 0.53, "M_noCM": 0.49}
+    ]
+  },
+  "horoi_neacsu_2026": {
+    "arxiv": "2605.21657",
+    "n_samples_per_interaction": 200,
+    "weights": {"GCN2850": 0.6666666666666666, "JUN45": 0.1666666666666667, "JJ44b": 0.1666666666666667},
+    "M_0nu_stats": {
+      "GCN2850": {"start": 2.389, "mean": 2.398, "std": 0.219},
+      "JUN45": {"start": 2.701, "mean": 2.685, "std": 0.220},
+      "JJ44b": {"start": 2.534, "mean": 2.499, "std": 0.152}
+    },
+    "reported_bma": {"mean": 2.46, "std": 0.25, "ci90": [1.89, 3.07]},
+    "minor_text_anomalies": [
+      "Line 115 says M0nu-M2nu correlation 'exceeding 0.8' whereas line 203 says 'rho > 0.9'.",
+      "Line 74 already sets e_p=1.5, e_n=1.1 as used for Table 1, while line 169 calls e_p=1.5, e_n=1.1 'adjusting' charges and lists smaller modified B(E2) values."
+    ]
+  },
+  "shickele_2026": {
+    "arxiv": "2606.09288",
+    "venue": "accepted in Phys. Rev. D",
+    "ge76_current_T12_yr": 1.9e26,
+    "ge76_nextgen_T12_yr": 1.3e28,
+    "ge76_nme_table1": {
+      "IBM": [6.89, 8.49],
+      "pnQRPA": [6.21, 9.02],
+      "NSM": [3.86, 5.03],
+      "MR_CDFT": [2.37, 6.34],
+      "GCF": [2.43, 3.79],
+      "VS_IMSRG": [2.09, 3.09],
+      "IMSRG_UQ": {"central": 2.76, "minus": 1.44, "plus": 1.26}
+    },
+    "ge76_current_limits_table2_meV": {
+      "IBM": [56, 69],
+      "pnQRPA": [53, 77],
+      "NSM": [95, 123],
+      "GCF": [126, 196],
+      "MR_CDFT": [75, 201],
+      "VS_IMSRG": [154, 228],
+      "IMSRG_UQ_reported": [119, 139]
+    },
+    "ge76_nextgen_limits_table3_meV": {
+      "IBM": [6.5, 8.0],
+      "pnQRPA": [6.1, 8.9],
+      "NSM": [11.0, 14.0],
+      "GCF": [15.0, 23.0],
+      "MR_CDFT": [8.7, 23.3],
+      "VS_IMSRG": [18.0, 26.0],
+      "IMSRG_UQ_reported": [14.0, 42.0]
+    },
+    "minor_text_anomalies": [
+      "Line 223 writes M_S^{0nu} with prefactor 2*(g_nu^{NN}/g_A) rather than g_A^{-2} (compare arXiv:2408.03373 Eq. (117) and arXiv:2612.04528 Eq. (1238)).",
+      "Line 162 reads 'only constrain only'.",
+      "Line 453 reads 'the Nat[PDF-587464-2024]'."
+    ]
+  },
+  "coraggio_2026": {
+    "arxiv": "2612.04528",
+    "venue": "Encyclopedia of Nuclear Physics chapter (LA-UR-26-28874)",
+    "line1410_claimed_pct_diff": 15.0,
+    "pauli_identity": "M^{AA}_{GT,sd} = -3 * M_{F,sd} for 1S0 (S=0, T=1) contact operator",
+    "tilde_g_nu_NN": {"Cirigliano_2020_2021": [1.3, 0.6], "VanGoffrier_2024": [1.4, 0.3]}
+  },
+  "legend_200_2026": {
+    "doi": "10.1103/25tk-nctn",
+    "citation_verified_via": "arXiv:2606.09288 library.bib (APS DOI URL behind Cloudflare, not bypassed)",
+    "journal": "Phys. Rev. Lett. 136, 022701 (2026)",
+    "combined_T12_limit_yr_per_2606": 1.9e26
+  }
+}

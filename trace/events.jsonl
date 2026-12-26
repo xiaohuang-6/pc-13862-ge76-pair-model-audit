@@ -1,0 +1,11 @@
+{"ts":"2026-12-26T06:17:09Z","event":"start","problem":"PC-013862","claim":"partial_result"}
+{"ts":"2026-12-26T06:17:34Z","event":"duplicate_check","repo":"OpenRSI-Foundation/physics-commons","queries":["PC-13862","PC-013862"],"hits":0}
+{"ts":"2026-12-26T06:18:10Z","event":"primary_sources_opened","arxiv":["2308.15634","2408.03373","2508.20323","2605.21657","2606.09288","2612.04528"],"doi_blocked_cloudflare":"10.1103/25tk-nctn"}
+{"ts":"2026-12-26T06:20:37Z","event":"exploratory_audit","archive_rows":32768,"rg_1s0_cutoffs":7,"lit_checks":"belley24,horoi26,nomura25,castillo24,shickele26,coraggio26"}
+{"ts":"2026-12-26T06:22:00Z","event":"solver_repair","file":"src/solve_fixed.cpp.gz","std":"ISO C++17","flags":"-O3 -std=c++17 -Wall -Wextra -Wpedantic -Werror"}
+{"ts":"2026-12-26T06:24:46Z","event":"bug_caught","detail":"PRNG (b,c) tolerance 2e-11 rejected valid setprecision(11) rounding (4.776e-11); updated to 5.01e-11"}
+{"ts":"2026-12-26T06:31:35Z","event":"bug_caught","detail":"Arb diff constructed mpmath reference outside ctx.dps=90 (1.062e-16); scoped inside ctx.dps=90 (-> 5.629e-81)"}
+{"ts":"2026-12-26T06:32:39Z","event":"bug_caught","detail":"flint 0.9.0 arb lacks add_error; replaced with exact endpoint enclosure arb.union"}
+{"ts":"2026-12-26T06:38:00Z","event":"verify_outputs_written","bit_exact_replay":"4/4","quad_err":"7.751e-57","arb_ub":"5.629e-81","rg_1s0_log_r2":"0.99999998","upstream_catches":7}
+{"ts":"2026-12-26T06:42:00Z","event":"markdown_fix","detail":"Removed stray trailing $ inside backticks on proof.md L123; all markdown files balanced"}
+{"ts":"2026-12-26T07:25:55Z","event":"verify_x2_and_tamper_pass","verify_x2_byte_identical":true,"tamper_tests_rejected":"14/14","assertion_check":"^FAIL:"}

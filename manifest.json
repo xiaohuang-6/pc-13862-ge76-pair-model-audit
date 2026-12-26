@@ -1,0 +1,153 @@
+{
+  "problem": "PC-013862",
+  "title": "Controlled light-neutrino-exchange matrix element for 76Ge neutrinoless double-beta decay",
+  "claim_type": "partial_result",
+  "open_problem_resolved": false,
+  "repository": "xiaohuang-6/pc-13862-ge76-pair-model-audit",
+  "license": {
+    "code": "Apache-2.0",
+    "text_and_data": "CC-BY-4.0"
+  },
+  "entry_points": {
+    "proof": "proof.md",
+    "verifier": "verify.sh",
+    "canonical_output": "check_output.txt",
+    "trace": "trace/events.jsonl",
+    "repaired_solver": "src/solve_fixed.cpp.gz",
+    "archive_manifest": "data/archive_manifest.json",
+    "literature_audit": "data/literature_audit.json"
+  },
+  "verification": {
+    "verify_x2_byte_identical": true,
+    "tamper_tests_rejected": "14/14",
+    "tamper_strict_fail_prefix": true,
+    "iso_cpp17_strict_flags": "-O3 -std=c++17 -Wall -Wextra -Wpedantic -Werror"
+  },
+  "primary_sources": [
+    "https://arxiv.org/abs/2308.15634",
+    "https://arxiv.org/abs/2408.03373",
+    "https://arxiv.org/abs/2508.20323",
+    "https://arxiv.org/abs/2605.21657",
+    "https://arxiv.org/abs/2606.09288",
+    "https://arxiv.org/abs/2612.04528",
+    "https://doi.org/10.1103/25tk-nctn"
+  ],
+  "summary": {
+    "archived_D_max_abs_err": "5.094e-12",
+    "archived_D_max_rel_err": "4.689e-11",
+    "archived_p_max_abs_err": "1.829e-09",
+    "archived_p_max_rel_err": "2.072e-09",
+    "archived_q_max_abs_err": "1.781e-09",
+    "archived_q_max_rel_err": "2.033e-09",
+    "archived_rows_total": 32768,
+    "archived_z_max_abs_err": "5.921e-13",
+    "archived_z_max_rel_err": "5.419e-11",
+    "bit_exact_replay_shards": "4/4",
+    "claim_type": "partial_result",
+    "em_resid_p_max_abs": "8.400e-12",
+    "em_resid_q_max_abs": "8.337e-12",
+    "fixed_max_rel_err": "2.098e-14",
+    "ge76_cross_model_M_ratio": "6.095",
+    "ge76_cross_model_T12_ratio": "37.14",
+    "lit_belley_gerda_central_meV": "186.56",
+    "lit_horoi_bma_mean_std_kde": "2.4627/0.2458",
+    "lit_nomura_rows_checked": 20,
+    "lit_shickele_t2_discrepancy_meV": "218.7",
+    "lit_upstream_catches": 7,
+    "problem": "PC-013862",
+    "quad_conv_slope": "-2.0000",
+    "rg_1s0_log_r2": "0.99999998",
+    "rg_1s0_log_slope_rel_err": "1.6650e-03",
+    "rg_1s0_p50_ren_vs_unren_pct": "2.62/78.76",
+    "thm1_max_arb_ub": "5.629e-81",
+    "thm1_max_quad_err": "7.751e-57",
+    "thm2_D_min_corner": "0.060958",
+    "thm2_c4_coeff_exact": "11.9360711677",
+    "thm2_c_star_min": "2.1742",
+    "thm2_f_max_c1": "1.00669282",
+    "thm2_qp_min_corner": "0.772683",
+    "thm2_r_over_fm": "1.7951323"
+  },
+  "files": {
+    "LICENSE": {
+      "bytes": 453,
+      "sha256": "7065273f3e05f0257f9583597258ccef196c1e8240aed977f1b325c5f28d58ae"
+    },
+    "README.md": {
+      "bytes": 3088,
+      "sha256": "5c95274d7a1cf4a19a540a973634f87ea833f4731afc66f4361526e1cdc76873"
+    },
+    "archive/README.md": {
+      "bytes": 801,
+      "sha256": "5b1959e40d1ae9b2738dec5a054234dcb93bb9dfc0a7fe8fb2d94c2539befa5f"
+    },
+    "archive/problem.json": {
+      "bytes": 3929,
+      "sha256": "b6e5f0b88edd8a36369907459f654e60beccda3daeab012bce451728bedfbcf6"
+    },
+    "archive/results_0.json.gz": {
+      "bytes": 319957,
+      "sha256": "d9bd12cfb6cf58ad07bc4175235bb06e460dd464a68f8021a5a558dd5f37f76e"
+    },
+    "archive/results_1.json.gz": {
+      "bytes": 318637,
+      "sha256": "70680f5cc16319692f10044d1c57112ec6587cc71003cd726232cbe362e0ba7a"
+    },
+    "archive/results_2.json.gz": {
+      "bytes": 317541,
+      "sha256": "6d62963d29d109f14a598f8b08a6d8291334cfc1da04bd001fc6227af5493245"
+    },
+    "archive/results_3.json.gz": {
+      "bytes": 317275,
+      "sha256": "71c2636064f740b6b47daf0bf89e1b9dfa83567b3ded0b13470b2369818f5121"
+    },
+    "archive/solve.cpp": {
+      "bytes": 1657,
+      "sha256": "b706a0f96d48ac2be9a90933a73ba9406a88872dbdc88806923b8edc8bf6db92"
+    },
+    "check_output.txt": {
+      "bytes": 1710,
+      "sha256": "85bd492bd84a798ec5d49b1b8140226df2c592988bebebabb90791102aaf0498"
+    },
+    "data/archive_manifest.json": {
+      "bytes": 2459,
+      "sha256": "cfd651c5a6d700064226c0bf49846f42367071f6cc4dcb86a26f068007660d64"
+    },
+    "data/exact_extremes.json": {
+      "bytes": 2501,
+      "sha256": "fa2cb0639359989a87f566c560121c21a1708a4fe6145ab0dc86ca157f385352"
+    },
+    "data/literature_audit.json": {
+      "bytes": 7008,
+      "sha256": "35914557c8ffab8049ac7ac268cf47e90f563aa398fe46d778243c886ab4d559"
+    },
+    "data/summary_metrics.json": {
+      "bytes": 12182,
+      "sha256": "eef32afa3b30119be7e0a6d4ce73e91d7f3c9c500b589ea5233f158814866c63"
+    },
+    "log.md": {
+      "bytes": 2136,
+      "sha256": "6570d3554bdc864872254c2c7df9a23ddebc0037058b074819400aa1045dec83"
+    },
+    "proof.md": {
+      "bytes": 22263,
+      "sha256": "5663adbff4d071dd7aa7000aa27efae5ff6abae97e3c0da5cafac60ca878451d"
+    },
+    "src/audit_pc13862.py": {
+      "bytes": 42304,
+      "sha256": "4a8f2c60bdee5062363739c17b9c4bb5feafb255eac85dd2f2fb5d4f7ee3ff68"
+    },
+    "src/solve_fixed.cpp.gz": {
+      "bytes": 3397,
+      "sha256": "99935c93d1e9cf7045e9dd80519d11fae5608820b657bd266f4097fb8755ee16"
+    },
+    "trace/events.jsonl": {
+      "bytes": 1737,
+      "sha256": "20aa0533e12013fc67e2d63e5121c17380087b1539c4c4d21b018f4c5f2103ab"
+    },
+    "verify.sh": {
+      "bytes": 1787,
+      "sha256": "18e83acc53c88f8104559a0e089f7cbb070482c8b48998fc37e5bf8959e32893"
+    }
+  }
+}

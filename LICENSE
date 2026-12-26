@@ -1,0 +1,5 @@
+Code in this repository (src/, verify.sh, archive/solve.cpp) is licensed under the Apache License, Version 2.0:
+  http://www.apache.org/licenses/LICENSE-2.0
+
+Text, proofs, documentation, and data files (README.md, proof.md, log.md, data/, archive/results_*.json.gz, archive/README.md, archive/problem.json, trace/) are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+  https://creativecommons.org/licenses/by/4.0/
